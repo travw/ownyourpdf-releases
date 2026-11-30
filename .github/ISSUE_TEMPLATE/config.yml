@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: OwnYourPDF Website & Support
+    url: https://ownyourpdf.com
+    about: Product overview, pricing, and private support via support@ownyourpdf.com
+  - name: oyp CLI Documentation
+    url: https://ownyourpdf.com/cli.html
+    about: CLI contract, cookbook recipes, and MCP server setup
